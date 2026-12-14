@@ -1432,7 +1432,7 @@
     if (readerEl && readerEl.classList.contains("is-open")) relayoutReader();
     else syncReaderBar();
 
-    document.title = `${nameFull} — ${I18N[lang]["hero.role"]}`;
+    document.title = `${nameFull} — ${I18N[lang]["hero.value"]}`;
 
     // re-observe freshly created nodes
     observeAll();

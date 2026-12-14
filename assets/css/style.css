@@ -382,27 +382,21 @@ html[lang="zh"] .hero__name .line{ display:inline-block; }
 html[lang="zh"] .hero__name .line + .line{ margin-left:.04em; }
 
 .hero__foot{
-  display:flex; justify-content:space-between; align-items:flex-end;
+  display:flex; justify-content:flex-start; align-items:flex-end;
   gap:40px;
   margin-top:clamp(20px,2.6vw,38px);
   padding-top:clamp(16px,1.8vw,24px);
   border-top:1px solid var(--line);
 }
-.hero__role{
-  margin:0;
-  font-size:clamp(12px,1vw,15px);
-  letter-spacing:.1em; text-transform:uppercase;
-  color:var(--ink);
-}
 .hero__lede{
   margin:0;
-  max-width:34ch;
+  max-width:48ch;
   font-family:var(--f-serif);
   font-style:italic;
   font-size:clamp(16px,1.5vw,23px);
   line-height:1.35;
   color:rgba(242,244,244,.66);
-  text-align:right;
+  text-align:left;
 }
 html[lang="zh"] .hero__lede{
   font-family:var(--f-cn); font-style:normal;
