@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Audience note — EN</title>
+<style>
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #14181c;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; box-sizing: border-box;
+    padding: 15mm 18mm 13mm;
+    position: relative; overflow: hidden;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .run { display: flex; justify-content: space-between; align-items: baseline;
+    padding-bottom: 7pt; border-bottom: .6pt solid #14181c; }
+  .run b { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 600;
+    font-size: 7.6pt; letter-spacing: .18em; text-transform: uppercase; }
+  .run span { font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 7.6pt; letter-spacing: .14em; color: #6b7075; }
+
+  h1 { font-size: 28pt; line-height: 1.1; margin: 22pt 0 0; letter-spacing: -.012em; }
+  .stand { font-size: 11pt; line-height: 1.55; color: #4a5055; margin: 10pt 0 0; max-width: 150mm; }
+
+  h2 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.2pt; font-weight: 700;
+    letter-spacing: .16em; text-transform: uppercase; margin: 19pt 0 6pt;
+    padding-bottom: 3.5pt; border-bottom: .5pt solid #ccd0d4; }
+  h2 i { font-style: normal; color: #1b48c4; margin-right: 7pt; }
+  p { font-size: 10.8pt; line-height: 1.66; margin: 0 0 6pt; }
+  p.big { font-size: 11pt; }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { font-size: 10.6pt; line-height: 1.62; padding-left: 12mm; position: relative;
+       margin-bottom: 6pt; }
+  li::before { content: "—"; position: absolute; left: 0; color: #1b48c4; }
+  li b { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.2pt;
+         letter-spacing: .1em; text-transform: uppercase; display: inline-block;
+         margin-right: 6pt; }
+
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 8pt; table-layout: fixed; }
+  th:nth-child(1), td:nth-child(1) { width: 32mm; }
+  th:nth-child(2), td:nth-child(2) { width: 62mm; }
+  th { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 7.2pt;
+       letter-spacing: .14em; text-transform: uppercase; text-align: left;
+       color: #6b7075; font-weight: 600; padding: 0 0 4.5pt;
+       border-bottom: .6pt solid #14181c; }
+  td { padding: 8pt 9pt 8pt 0; border-bottom: .4pt solid #dfe2e5;
+       vertical-align: top; font-size: 9.8pt; line-height: 1.5; }
+  td.k { font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700;
+         font-size: 8.4pt; letter-spacing: .07em; text-transform: uppercase;
+         color: #14181c; width: 33mm; }
+  td.k em { display: block; font-style: normal; font-family: Georgia, serif;
+            font-size: 9pt; letter-spacing: 0; text-transform: none;
+            color: #6b7075; margin-top: 1pt; font-weight: 400; }
+
+  .pull { border-left: 2pt solid #1b48c4; padding: 2pt 0 2pt 9pt; margin: 12pt 0 0;
+          font-size: 11pt; line-height: 1.55; color: #14181c; }
+
+  .foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm;
+    display: flex; justify-content: space-between;
+    font-family: "Helvetica Neue", Arial, sans-serif; font-size: 7.4pt;
+    letter-spacing: .1em; color: #7a8085; padding-top: 6pt; border-top: .5pt solid #ccd0d4; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="run">
+    <b>Life, Restart — audience note</b>
+    <span>01 / 02</span>
+  </div>
+
+  <h1>Who votes, and what a vote is worth</h1>
+  <p class="stand">The proposal argues that generated video makes an interactive drama affordable.
+    This note asks the next question: who actually votes, and what their votes can tell you.</p>
+
+  <h2><i>1</i>The question</h2>
+  <p class="big">An interactive drama is usually pitched as a series with more branches. It is really a
+    different contract with the audience: the viewer no longer decides whether to keep watching — they
+    decide inside the story. So the number that matters is not how many people watch, but how many are
+    willing to choose for a character, and how often they come back to do it again.</p>
+
+  <h2><i>2</i>What the proposal already assumes</h2>
+  <p>Ten pages rest on three assumptions, and each one can be tested.</p>
+  <ul>
+    <li><b>Public</b>People will vote where others can see. A vote is a statement, not a private
+      preference.</li>
+    <li><b>Selection</b>A branch is worth what is chosen, not what is shot. Twelve choice points are
+      twelve chances to lose someone; only the winning branch has to be produced.</li>
+    <li><b>The host</b>The host is the part that cannot be generated. A model can write the branch; it
+      cannot hold a room, or own a recommendation.</li>
+  </ul>
+
+  <h2><i>3</i>What a vote actually measures</h2>
+  <p>Three readings, in ascending order of usefulness — and how each one lies.</p>
+  <table>
+    <tr><th>Read</th><th>What it shows</th><th>How it misleads</th></tr>
+    <tr>
+      <td class="k">Retention<em>next episode</em></td>
+      <td>Whether the people who voted came back the following week.</td>
+      <td>One shared episode can carry a whole season’s number.</td>
+    </tr>
+    <tr>
+      <td class="k">Heat<em>branch split</em></td>
+      <td>A difference in expectation between two branches.</td>
+      <td>A very wide gap usually means one option is obviously right — a design failure.</td>
+    </tr>
+    <tr>
+      <td class="k">Persuasion<em>before / after</em></td>
+      <td>Whether the host’s analysis moves the vote.</td>
+      <td>Needs a first poll nobody skips; late voters skew it.</td>
+    </tr>
+  </table>
+  <p>Only the third tests what the programme claims to do: argue with someone, and change their
+    choice. The first two are what a platform will show you for free.</p>
+
+  <div class="foot"><span>Ziyan Geng · 2026</span><span>Companion to the ten-page proposal</span></div>
+</section>
+
+<section class="page">
+  <div class="run">
+    <b>Life, Restart — audience note</b>
+    <span>02 / 02</span>
+  </div>
+
+  <h2 style="margin-top:0"><i>4</i>A design that could answer it</h2>
+  <p>One episode, about a hundred viewers, four measurements. Not a study — a smoke test: enough to
+    see whether the vote moves, not enough to claim a rate.</p>
+  <table>
+    <tr><th>Measure</th><th>How to take it</th><th>What it needs</th></tr>
+    <tr>
+      <td class="k">Before / after<em>persuasion</em></td>
+      <td>Poll before the host segment, poll again after it; the movement is the number.</td>
+      <td>Same session, no cut between the two polls.</td>
+    </tr>
+    <tr>
+      <td class="k">Dissent<em>the third option</em></td>
+      <td>An explicit “I don’t buy it”, so disagreement is not read as indecision.</td>
+      <td>One extra button; it changes how the split reads.</td>
+    </tr>
+    <tr>
+      <td class="k">Drop-off<em>per beat</em></td>
+      <td>Log the exit point for every beat, not just the end of the episode.</td>
+      <td>Episode built in beats the data can separate.</td>
+    </tr>
+    <tr>
+      <td class="k">Two hosts<em>the real variable</em></td>
+      <td>Same script, two hosts, if the budget allows it.</td>
+      <td>Doubles the shoot only if the host is the only change.</td>
+    </tr>
+  </table>
+
+  <h2><i>5</i>Three limits I would write into any report</h2>
+  <ul>
+    <li><b>Self-selection</b>People who already like the form are more likely to vote, so both heat and
+      retention inflate.</li>
+    <li><b>Performance</b>Some votes are statements about the voter, not about the story.</li>
+    <li><b>Opaque economics</b>Per-view revenue share is not public, so cost per episode can only be
+      given as a range.</li>
+  </ul>
+
+  <div class="pull">A vote is evidence of attention. It is not evidence of quality, and it is never a
+    sample of the audience.</div>
+
+  <h2><i>6</i>What I would ask the platform for</h2>
+  <ul>
+    <li><b>Per beat</b>Completion measured at every beat, so the drop-off has a place, not just a
+      percentage.</li>
+    <li><b>Participation</b>Voters as a share of the people who finished the episode — not a raw vote
+      count.</li>
+    <li><b>A range</b>Revenue share stated as an interval, with the platform named.</li>
+  </ul>
+
+  <h2><i>7</i>Why this note exists</h2>
+  <p class="big">The proposal answers whether the programme can be made. This note asks what would show
+    whether it works — and names what I could not conclude from a vote alone. That line, more than any
+    single film, is the one I want two years to sharpen.</p>
+
+  <div class="foot"><span>Ziyan Geng · 2026</span><span>Companion to the ten-page proposal</span></div>
+</section>
+
+</body>
+</html>

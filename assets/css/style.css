@@ -1633,6 +1633,38 @@ html[lang="zh"] .warn__d{ font-size:13px; line-height:2; }
 }
 .doc:hover .doc__go{ transform:translate(3px,-3px); }
 
+/* 提案旁边那份两页笔记：方法 + 限制。
+   提案证明「做得起」，这两页证明「想过怎么验证」，是给偏理论的一条路看的。 */
+.note-line{
+  margin-top:15px; padding-top:13px;
+  border-top:1px solid var(--line);
+  display:flex; flex-direction:column; gap:5px;
+}
+.note-line__top{
+  display:flex; align-items:baseline; justify-content:space-between; gap:12px;
+}
+.note-line__k{
+  font-size:9px; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--accent-hi); font-weight:500;
+}
+html[lang="zh"] .note-line__k{ letter-spacing:.14em; }
+.note-line__t{
+  font-size:clamp(13px,1.05vw,15.5px); color:var(--ink);
+  text-decoration:none; letter-spacing:-.005em;
+  border-bottom:1px solid transparent; align-self:flex-start;
+  transition:color .25s, border-color .25s;
+}
+.note-line__t:hover{ color:var(--accent-hi); border-color:var(--accent); }
+.note-line__s{ font-size:11.5px; color:rgba(242,244,244,.42); }
+.note-line__l{ display:flex; gap:14px; flex:0 0 auto; }
+.note-line__l a{
+  font-size:11.5px; letter-spacing:.06em;
+  color:rgba(242,244,244,.58);
+  border-bottom:1px solid var(--line); padding-bottom:2px;
+  transition:color .25s, border-color .25s;
+}
+.note-line__l a:hover{ color:var(--accent-hi); border-color:var(--accent); }
+
 /* ══════════ SCRIPT READER ══════════ */
 .reader{
   position:fixed; inset:0; z-index:200;

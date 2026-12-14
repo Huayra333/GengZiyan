@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8" />
+<title>受众笔记 — 中文</title>
+<style>
+  @page { size: A4; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #fff; }
+  body {
+    font-family: Georgia, "Songti SC", "SimSun", serif;
+    color: #14181c;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; height: 297mm; box-sizing: border-box;
+    padding: 15mm 18mm 13mm;
+    position: relative; overflow: hidden;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .run { display: flex; justify-content: space-between; align-items: baseline;
+    padding-bottom: 7pt; border-bottom: .6pt solid #14181c; }
+  .run b { font-family: "Microsoft YaHei", sans-serif; font-weight: 600;
+    font-size: 7.8pt; letter-spacing: .16em; }
+  .run span { font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 7.6pt; letter-spacing: .14em; color: #6b7075; }
+
+  h1 { font-family: "Microsoft YaHei", sans-serif; font-size: 26pt; font-weight: 700;
+       line-height: 1.24; margin: 20pt 0 0; letter-spacing: .01em; }
+  .stand { font-size: 10.8pt; line-height: 1.72; color: #4a5055; margin: 9pt 0 0; max-width: 152mm; }
+
+  h2 { font-family: "Microsoft YaHei", sans-serif; font-size: 8.4pt; font-weight: 700;
+    letter-spacing: .16em; margin: 19pt 0 6pt;
+    padding-bottom: 3.5pt; border-bottom: .5pt solid #ccd0d4; }
+  h2 i { font-style: normal; color: #1b48c4; margin-right: 7pt; }
+  p { font-size: 10.4pt; line-height: 1.8; margin: 0 0 5pt; }
+  p.big { font-size: 10.7pt; }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { font-size: 10.4pt; line-height: 1.76; padding-left: 9mm; position: relative;
+       margin-bottom: 5pt; }
+  li::before { content: "—"; position: absolute; left: 0; color: #1b48c4; }
+  li b { font-family: "Microsoft YaHei", sans-serif; font-size: 9pt; font-weight: 600;
+         letter-spacing: .04em; display: inline-block; margin-right: 6pt; }
+
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 8pt; table-layout: fixed; }
+  th:nth-child(1), td:nth-child(1) { width: 32mm; }
+  th:nth-child(2), td:nth-child(2) { width: 62mm; }
+  th { font-family: "Microsoft YaHei", sans-serif; font-size: 7.4pt;
+       letter-spacing: .12em; text-align: left; color: #6b7075; font-weight: 600;
+       padding: 0 0 4.5pt; border-bottom: .6pt solid #14181c; }
+  td { padding: 8pt 9pt 8pt 0; border-bottom: .4pt solid #dfe2e5;
+       vertical-align: top; font-size: 9.6pt; line-height: 1.7; }
+  td.k { font-family: "Microsoft YaHei", sans-serif; font-weight: 600;
+         font-size: 9pt; color: #14181c; width: 30mm; }
+  td.k em { display: block; font-style: normal; font-size: 8.4pt; color: #6b7075;
+            margin-top: 1pt; font-weight: 400; }
+
+  .pull { border-left: 2pt solid #1b48c4; padding: 2pt 0 2pt 9pt; margin: 10pt 0 0;
+          font-size: 11pt; line-height: 1.7; color: #14181c; }
+
+  .foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm;
+    display: flex; justify-content: space-between;
+    font-family: "Microsoft YaHei", sans-serif; font-size: 7.6pt;
+    color: #7a8085; padding-top: 6pt; border-top: .5pt solid #ccd0d4; }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="run">
+    <b>人生重启局 · 受众笔记</b>
+    <span>01 / 02</span>
+  </div>
+
+  <h1>谁会投票，一票值多少</h1>
+  <p class="stand">提案回答「这样一档节目做不做得起」。这两页问下一层：到底谁会投，投出来的东西又能说明什么。</p>
+
+  <h2><i>1</i>问题</h2>
+  <p class="big">互动剧常被说成「分支更多的剧」。它其实换了一份和观众的新契约：观众不再决定要不要看下去，而是在故事里做决定。所以关键数字不是有多少人看，而是有多少人愿意替一个虚构的人做决定——以及愿意回来做几次。</p>
+
+  <h2><i>2</i>提案已经押上的三个假设</h2>
+  <p>十页提案其实靠三条假设站着，每一条都能被检验。</p>
+  <ul>
+    <li><b>公开</b>人愿意在别人看得见的地方投票。票是表态，不是私底下的偏好。</li>
+    <li><b>选择</b>分支的价值在「被选中」，不在「被拍出来」。十二个节点是十二次流失机会，只有胜出的那条需要制作。</li>
+    <li><b>主持人</b>主持人是唯一不能被生成的部分。模型能写分支，撑不住一个场子，也没法替一个推荐负责。</li>
+  </ul>
+
+  <h2><i>3</i>一张票其实在测什么</h2>
+  <p>三种读法，越往后越有用——以及每一种怎么骗人。</p>
+  <table>
+    <tr><th>读法</th><th>它显示什么</th><th>它怎么骗人</th></tr>
+    <tr>
+      <td class="k">留存<em>下一期</em></td>
+      <td>投过票的人，下一周还回来吗。</td>
+      <td>一期爆掉，能撑起一整季的数字。</td>
+    </tr>
+    <tr>
+      <td class="k">热度<em>分支票差</em></td>
+      <td>两条分支之间期待值的差。</td>
+      <td>差距过大通常意味着某个选项「显然对」——那是设计失败。</td>
+    </tr>
+    <tr>
+      <td class="k">说服<em>前后测</em></td>
+      <td>主持人的分析能不能让票移动。</td>
+      <td>需要一个没人跳过的首投；晚投的人会把结果带偏。</td>
+    </tr>
+  </table>
+  <p>只有第三种在检验节目真正的主张：对着一个人讲道理，能不能改变他的选择。前两种是平台免费给你的那两块屏。</p>
+
+  <div class="foot"><span>耿子严 · 2026</span><span>十页节目提案的附页</span></div>
+</section>
+
+<section class="page">
+  <div class="run">
+    <b>人生重启局 · 受众笔记</b>
+    <span>02 / 02</span>
+  </div>
+
+  <h2 style="margin-top:0"><i>4</i>一个能回答它的设计</h2>
+  <p>一期节目、约一百名观众、四个测量。这不是研究，是一次烟雾测试：够看清票会不会动，不够报出一个比率。</p>
+  <table>
+    <tr><th>测量</th><th>怎么取</th><th>它需要什么</th></tr>
+    <tr>
+      <td class="k">前后测<em>说服</em></td>
+      <td>主持人分析前投一次，分析后再投一次；两次之间的移动量就是数。</td>
+      <td>同一个会话里投完，中间不许切走。</td>
+    </tr>
+    <tr>
+      <td class="k">异议<em>第三个选项</em></td>
+      <td>单列一个「我不信」，别把不同意读成没想好。</td>
+      <td>只多一个按钮，却改变票差怎么读。</td>
+    </tr>
+    <tr>
+      <td class="k">流失<em>按环节</em></td>
+      <td>记录每一段的退出位置，不只看整期播完没有。</td>
+      <td>节目要按能被数据分开的环节来搭。</td>
+    </tr>
+    <tr>
+      <td class="k">两个主持人<em>真正的变量</em></td>
+      <td>同一份脚本，换两个主持人各跑一遍（预算允许的话）。</td>
+      <td>只有主持人变了，才值得多拍一遍。</td>
+    </tr>
+  </table>
+
+  <h2><i>5</i>我会写进任何一份报告的三个限制</h2>
+  <ul>
+    <li><b>自选样本</b>本来就爱看这类内容的人更愿意投，热度和留存都会虚高。</li>
+    <li><b>表演性</b>有些票是在说「我是谁」，不是在说「剧情该往哪走」。</li>
+    <li><b>分账不透明</b>单次播放的分成不公开，单期成本只能给区间，给不出一个数。</li>
+  </ul>
+
+  <div class="pull">票能证明有人在意。它证明不了好坏，也从来不是观众的样本。</div>
+
+  <h2><i>6</i>我会向平台要什么</h2>
+  <ul>
+    <li><b>按环节</b>完播率要按环节给，流失才有位置，而不只是一个百分比。</li>
+    <li><b>参与率</b>投票人数要除以看完的人数，而不是给一个总票数。</li>
+    <li><b>给区间</b>分账写明口径，给区间，不写成一个数。</li>
+  </ul>
+
+  <h2><i>7</i>这两页为什么存在</h2>
+  <p class="big">提案回答「做不做得起」，这两页问「凭什么说它成立」，并且明确写出：只靠投票，我判断不了什么。这条界线，比任何一支片子，都更接近我想用两年时间练的东西。</p>
+
+  <div class="foot"><span>耿子严 · 2026</span><span>十页节目提案的附页</span></div>
+</section>
+
+</body>
+</html>
