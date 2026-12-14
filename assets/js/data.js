@@ -34,7 +34,7 @@ const WORK_GROUPS = [
     id: "ai",
     k: "Ⅰ",
     t: { en: "AIGC experiments", zh: "AIGC 创新实践" },
-    d: { en: "Two films generated frame by frame with a video model: shot list, prompts, selection, cut. The programme proposal that grew out of them gets its own section below.",
+    d: { en: "Two films generated frame by frame with a video model: shot list, prompts, selection, cut — and a proposal below that asks what running one costs.",
          zh: "两支逐帧由视频模型生成的片子：分镜、提示词、选片、剪辑。由它长出来的那份节目提案，单独放在下面一节。" },
     hint: { en: "Start here", zh: "从这里开始" }
   },
@@ -49,8 +49,8 @@ const WORK_GROUPS = [
     id: "biz",
     k: "Ⅲ",
     t: { en: "Commercial & social", zh: "商业传播与受众触达" },
-    d: { en: "Vertical, one-man, cut for a phone screen — and the first time I had to think about who would actually stop and watch.",
-         zh: "竖屏、一个人、为手机屏幕而剪——也是我第一次不得不去想：到底谁会停下来看。" }
+    d: { en: "Vertical, one-man, cut for a phone screen — and the first time I had to think about who would actually stop, and why they would stay.",
+         zh: "竖屏、一个人、为手机屏幕而剪——也是我第一次不得不去想：到底谁会停下来看，又为什么会看下去。" }
   }
 ];
 
@@ -251,7 +251,7 @@ const HOBBIES = [
 const MARQUEE = [
   "DOCUMENTARY", "REPORT · SHOOT · EDIT", "GENERATIVE IMAGE",
   "采编播", "AI VIDEO", "AUDIENCE & MARKET", "影像叙事",
-  "商业模型", "PROMPT AS SHOT LIST"
+  "PERSUASION", "商业模型", "媒介与社会", "PROMPT AS SHOT LIST"
 ];
 
 /* ─────────────────────────────────────────────
@@ -268,7 +268,7 @@ const I18N = {
     "hero.first": "Ziyan",
     "hero.last": "Geng",
     "hero.role": "Communication",
-    "hero.lede": "Trained to report, shoot, cut and host — now learning what it takes to get a good idea made, paid for and actually watched.",
+    "hero.lede": "Trained to report, shoot, cut and host — now learning what it takes to get a good idea made, paid for, watched, and to understand why it persuades.",
     "hero.based": "Based in",
     "hero.city": "Zhengzhou, China",
     "hero.status": "Applying for",
@@ -333,9 +333,9 @@ const I18N = {
     "a.t2": "person,",
     "a.t3": "whole crew",
     "a.cap": "Zhengzhou, 2026",
-    "a.lead": "A one-person crew who reads the budget.",
+    "a.lead": "A one-person crew who reads the budget — and the audience.",
     "a.p1": "Broadcasting and Hosting at Henan University of Technology, where cǎi-biān-bō means the interview, the camera and the cut are one job. The finance minor is why cost, schedule and payback sit inside how I pitch an idea — not at the end of it.",
-    "a.p2": "A documentary feature, a horror short, a campus newscast, two AI films and one ten-page proposal — often inside the same month.",
+    "a.p2": "A documentary feature, a horror short, a campus newscast, two AI films and one ten-page proposal — often inside the same month. The proposal is the only one that has to survive being read rather than watched.",
     "a.f2k": "Minor",
     "a.f2v": "Finance",
     "a.skills": "Capabilities",
@@ -344,7 +344,7 @@ const I18N = {
     "a.sk3": "Non-linear editing · Premiere · AE",
     "a.sk4": "AI video & image generation",
     "a.sk5": "Python · data & automation",
-    "a.sk6": "Budget · schedule · pitch",
+    "a.sk6": "Proposal · budget · audience",
     "a.path": "Path",
     "a.tl1t": "Henan University of Technology",
     "a.tl1d": "Cǎi-biān-bō curriculum",
@@ -373,11 +373,11 @@ const I18N = {
     "hero.first": "耿子严",
     "hero.last": "",
     "hero.role": "传理学",
-    "hero.lede": "采、编、播都是自己来。现在想弄清楚：一个好想法，怎么被做出来、被算清账，再被对的人看到。",
+    "hero.lede": "采、编、播都是自己来。现在想弄清楚：一个好想法，怎么被做出来、被算清账，再被对的人看到，又凭什么说服人。",
     "hero.based": "所在地",
     "hero.city": "中国 郑州",
     "hero.status": "申请方向",
-    "hero.value": "传理学文学硕士 · 2027 入学",
+    "hero.value": "传播学文学硕士 · 2027 入学",
     "hero.scroll": "下滑",
 
     /* 01 自述已撤掉，见上方英文注释 */
@@ -436,9 +436,9 @@ const I18N = {
     "a.t2": "就是",
     "a.t3": "整个组",
     "a.cap": "郑州，2026",
-    "a.lead": "一个人就是一个组，还看得懂预算表。",
+    "a.lead": "一个人就是一个组，看得懂预算表，也读得懂观众。",
     "a.p1": "河南工业大学播音与主持艺术，采编播一体：采访、拍摄、剪辑由同一个人干完。辅修金融——所以成本、排期和回报率会写进我怎么提一个想法，而不是最后才补。",
-    "a.p2": "一支专题片、一支恐怖短片、一期校园新闻、两支 AI 片、一份十页提案——常常挤在同一个月里。",
+    "a.p2": "一支专题片、一支恐怖短片、一期校园新闻、两支 AI 片、一份十页提案——常常挤在同一个月里。提案是唯一一份要经得起「读」、而不只是「看」的东西。",
     "a.f2k": "辅修",
     "a.f2v": "金融",
     "a.skills": "能力",
@@ -447,7 +447,7 @@ const I18N = {
     "a.sk3": "非线性编辑 · Premiere · AE",
     "a.sk4": "AI 视频与图像生成",
     "a.sk5": "Python · 数据处理",
-    "a.sk6": "预算 · 排期 · 提案",
+    "a.sk6": "提案 · 预算 · 受众",
     "a.path": "经历",
     "a.tl1t": "河南工业大学",
     "a.tl1d": "采编播方向",
